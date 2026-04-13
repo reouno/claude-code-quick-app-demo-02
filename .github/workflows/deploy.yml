@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - main
-      - claude/sales-automation-dashboard-TdbOf
   workflow_dispatch:
 
 permissions:
